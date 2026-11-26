@@ -1,0 +1,10 @@
+/freebuff
+/project-id
+node_modules
+/dist
+/release
+.env
+*.local
+.release
+playwright-report
+test-results
