@@ -7,7 +7,7 @@
 <p><strong>Turn your goals into a daily quest.</strong></p>
 
 <p>A habit tracker built like an arcade cabinet: one shared daily quest, XP, streaks,<br />
-leagues, boss fights and a task library.</p>
+leagues and a task library.</p>
 
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev)
